@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.streamlit/
+chroma_data/
+*.pdf
+venv/
+.DS_Store
+*.egg-info/
+dist/
+build/
